@@ -1,0 +1,8 @@
+[project]
+name = "starchip-8"
+version = "0.0.1"
+description = "Simple CHIP-8 emulator as a blog tutorial-writing exercise"
+requires-python = ">=3.14"
+dependencies = [
+    "pysdl2",
+]
